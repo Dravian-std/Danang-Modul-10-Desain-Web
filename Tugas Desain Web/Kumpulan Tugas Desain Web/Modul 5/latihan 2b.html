@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Desain Responsif dengan Flexbox</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style type="text/css">
+        * {
+            box-sizing: border-box;
+        }
+
+        #wrapper {
+            margin: auto;
+            width: 100%;
+        }
+
+        #header {
+            height: 150px;
+            padding: 20px;
+            border: 2px solid red;
+            margin-bottom: 10px;
+        }
+
+        #nav {
+            margin: auto;
+            padding: 20px;
+            border: 2px solid red;
+            margin-bottom: 10px;
+
+            /* Menggunakan Flexbox */
+            display: flex;
+            flex-wrap: wrap; /* Mengizinkan elemen turun ke baris baru */
+            justify-content: space-between; /* Memberi jarak otomatis antar kotak */
+        }
+
+        /* Agar judul H2 mengambil lebar penuh (1 baris sendiri) */
+        #nav h2 {
+            width: 100%;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .box {
+            width: 23%;          /* 4 Kolom di Desktop */
+            height: 120px;
+            background: red;
+            border: 2px solid red;
+        }
+
+        #footer {
+            padding: 20px;
+            height: 120px;
+            border: 2px solid red;
+        }
+
+        /* Tablet (2 Kolom) */
+        @media only screen and (max-width: 1080px) {
+            .box {
+                width: 48%;
+                margin-bottom: 15px; /* Jarak antara baris atas & bawah */
+            }
+        }
+
+        /* Smartphone (1 Kolom) */
+        @media only screen and (max-width: 640px) {
+            .box {
+                width: 100%;
+                margin-bottom: 15px; /* Jarak antar kotak saat menumpuk */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="wrapper">
+        <div id="header">
+            <h2>Header</h2>
+        </div>
+
+        <div id="nav">
+            <h2>Services</h2>
+            <div class="box">BOX 1</div>
+            <div class="box">BOX 2</div>
+            <div class="box">BOX 3</div>
+            <div class="box">BOX 4</div>
+        </div>
+
+        <div id="footer">
+            <h2>Footer</h2>
+        </div>
+    </div>
+
+</body>
+</html>

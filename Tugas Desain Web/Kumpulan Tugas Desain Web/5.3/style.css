@@ -1,0 +1,164 @@
+body {
+    padding: 0px;
+    margin: 0px;
+    background: #e1e1e1;
+    font-family: Arial, sans-serif;
+}
+
+/* Pembungkus Utama */
+#wrap {
+    width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+/* Sidebar Kiri */
+#kiri {
+    width: 250px;
+    float: left;
+    background: #f4f4f4;
+    padding: 15px;
+    box-sizing: border-box;
+    min-height: 600px;
+}
+
+#kiri h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#kiri ul {
+    list-style: none;
+    padding: 0;
+}
+
+#kiri ul li a {
+    display: block;
+    padding: 8px 0;
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Header Kanan */
+#header {
+    width: 750px;
+    float: right;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#header #judul a {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#header .desc {
+    font-size: 14px;
+    color: #bdc3c7;
+    margin-top: 5px;
+}
+
+/* Menu Navigasi Utama */
+#menu {
+    width: 750px;
+    float: right;
+    background: #34495e;
+}
+
+#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+#menu ul li {
+    float: left;
+    position: relative;
+}
+
+#menu ul li a {
+    display: block;
+    padding: 12px 18px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#menu ul li a:hover {
+    background: #1abc9c;
+}
+
+/* Submenu Dropdown Tingkat 1 */
+#menu ul ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 160px;
+    background: #34495e;
+    z-index: 99;
+}
+
+#menu ul ul li {
+    width: 100%;
+    float: none;
+}
+
+/* Submenu Dropdown Tingkat 2 */
+#menu ul ul ul {
+    top: 0;
+    left: 100%;
+}
+
+/* Menampilkan Submenu saat Hover */
+#menu ul li:hover > ul {
+    display: block;
+}
+
+/* Area Konten Utama */
+#konten {
+    width: 750px;
+    float: right;
+    padding: 20px;
+    box-sizing: border-box;
+    min-height: 400px;
+}
+
+#konten .posttitle {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 5px;
+}
+
+#konten .post {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+#konten .post img {
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    padding: 3px;
+    background: #fff;
+}
+
+/* Footer (Reset Float) */
+#footer {
+    clear: both;
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    line-height: 1.5;
+}

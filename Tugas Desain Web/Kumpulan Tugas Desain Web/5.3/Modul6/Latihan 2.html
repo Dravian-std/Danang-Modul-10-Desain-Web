@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Latihan 2 - Highlight Paragraf</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        /* Tampilan khusus untuk kata/frasa target saat kelas 'active' diaktifkan */
+        .hl.active {
+            color: red;
+            background-color: yellow;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 6px 12px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>PTIK FKIP UNS</h1>
+
+    <p>
+        The <span class="hl">Faculty of Teacher Training and Education,</span> <span class="hl">Sebelas Maret University,</span> Surakarta is an <span class="hl">Educational Personnel Education Institution (LPTK)</span> which has 24 study programs in 6 majors. Each study program has its own characteristics in producing <span class="hl">superior, strong and intelligent educational staff.</span>
+    </p>
+
+    <p>
+        The <span class="hl">Informatics and Computer Technology Education (PTIK)</span> study program is planned to take shelter in the management of the <span class="hl">Engineering and Vocational Education (PTK)</span> department. This placement revises our previous statement, where the PTIK study program is under the P.MIPA department. PTIK is a study program that will produce graduates who are <span class="hl">prioritized to teach in vocational/vocational programs.</span> So, it would be better if PTIK was under the PTK department which oversees vocational programs such as <span class="hl">Building Engineering Education,</span> and <span class="hl">Mechanical Engineering Education.</span> To meet the needs of lecturers in the field of information technology that cannot be met by the PTK department, PTIK will conduct <span class="hl">resource sharing with the mathematics study program.</span>
+    </p>
+
+    <button onclick="toggleHighlight()">Highlight Paragraf</button>
+
+    <script>
+        function toggleHighlight() {
+            // Mengambil semua elemen yang memiliki kelas 'hl'
+            var elements = document.querySelectorAll('.hl');
+            
+            // Menambah/menghapus kelas 'active' saat tombol diklik
+            elements.forEach(function(el) {
+                el.classList.toggle('active');
+            });
+        }
+    </script>
+
+</body>
+</html>
